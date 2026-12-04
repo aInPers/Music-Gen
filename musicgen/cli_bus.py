@@ -147,7 +147,7 @@ def register_bus_commands(sub) -> None:
     p_send.add_argument("project", help="*.musicproj 工程文件")
     p_send.add_argument("--track", required=True, help="1-based 序号 / 名称 / 文件名")
     p_send.add_argument("--to", required=True, help="目标总线名")
-    p_send.add_argument("--amount", required=True, help="发送量 0–1 或百分比，如 0.35 / 35%")
+    p_send.add_argument("--amount", required=True, help="发送量 0–1 或百分比，如 0.35 / 35%%")
     p_send.set_defaults(func=cmd_bus_send)
 
     p_unsend = bus_sub.add_parser("unsend", help="取消一条发送")
